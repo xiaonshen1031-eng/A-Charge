@@ -1,0 +1,40 @@
+{
+  "datasets": [
+    {
+      "key": "suzhou",
+      "file": "suzhou_hourly_load.parquet",
+      "rows": 26280,
+      "columns": 9,
+      "start": "2021-01-01 00:00:00",
+      "end": "2023-12-31 23:00:00",
+      "target": "load_kw"
+    },
+    {
+      "key": "zhenjiang",
+      "file": "zhenjiang_hourly_load.parquet",
+      "rows": 17520,
+      "columns": 9,
+      "start": "2022-01-01 00:00:00",
+      "end": "2023-12-31 23:00:00",
+      "target": "load_kw"
+    },
+    {
+      "key": "shenzhen",
+      "file": "shenzhen_hourly_occupancy.parquet",
+      "rows": 720,
+      "columns": 8,
+      "start": "2022-06-19 00:00:00",
+      "end": "2022-07-18 23:00:00",
+      "target": "occupied_piles"
+    },
+    {
+      "key": "los_angeles",
+      "file": "los_angeles_hourly_charging.parquet",
+      "rows": 4392,
+      "columns": 21,
+      "start": "2023-04-01 00:00:00",
+      "end": "2023-09-30 23:00:00",
+      "target": "target_kw"
+    }
+  ]
+}
